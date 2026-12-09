@@ -50,6 +50,7 @@
 | Certification | Issuer |
 | --- | --- |
 | AWS Certified Data Engineer – Associate | Amazon Web Services |
+| Databricks Certified Data Engineer Associate | Databricks Academy |
 | Databricks Certified Generative AI Engineer Associate | Databricks Academy |
 | Knowledge Badge: Building Retrieval Agents on Databricks | Databricks Academy |
 | Knowledge Badge: Building Single-Agent Applications on Databricks | Databricks Academy |
