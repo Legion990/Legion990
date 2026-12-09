@@ -61,6 +61,7 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [databricks-agent-investigator](https://github.com/Legion990/databricks-agent-investigator) | AI agent that investigates failed Lakeflow Jobs: gathers evidence from system tables, classifies the root cause with rule-based confidence and writes cited reports in a Databricks App | Databricks · LangGraph · Lakeflow · DABs |
 | [Meta-Data-Ingestion-Streaming](https://github.com/Legion990/Meta-Data-Ingestion-Streaming) | Metadata-driven streaming ingestion | PySpark · Structured Streaming |
 | [assetbundles](https://github.com/Legion990/assetbundles) | Databricks Asset Bundles integration: jobs and notebooks deployed as code | Databricks · DABs |
 | [netflixdbt](https://github.com/Legion990/netflixdbt) | Analytics engineering project modelling Netflix data with dbt | dbt · SQL |
