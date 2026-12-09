@@ -53,7 +53,6 @@
 | Databricks Certified Generative AI Engineer Associate | Databricks Academy |
 | Knowledge Badge: Building Retrieval Agents on Databricks | Databricks Academy |
 | Knowledge Badge: Building Single-Agent Applications on Databricks | Databricks Academy |
-| Claude Data Architect Foundations | Anthropic (2026) |
 
 🔗 You can verify all badges on [Credly](https://www.credly.com/users/anubhab-saha.12fad174).
 
