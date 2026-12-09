@@ -71,13 +71,6 @@
 
 **Earlier work:** [passenger-counter](https://github.com/Legion990/passenger-counter) (HTML/CSS/JS) · [coursera-test](https://github.com/Legion990/coursera-test)
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Legion990&show_icons=true&hide_border=true&theme=github_dark&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Legion990&layout=compact&hide_border=true&theme=github_dark" alt="Top languages"/>
-</p>
-
 ---
 
 <p align="center"><i>Open to conversations about lakehouse architecture, data platform engineering, and AI for DataOps.</i></p>
